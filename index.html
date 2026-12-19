@@ -93,7 +93,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } }
 .hero-text { display: grid; gap: 16px; }
 .hero-kicker { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--band-muted); }
-.wordmark { font-family: var(--serif); font-weight: 700; font-size: clamp(3.4rem, 2rem + 6vw, 6.2rem); line-height: 0.95; letter-spacing: 0.01em; color: var(--band-ink); }
+.wordmark { margin: 0; line-height: 0; }
+.wordmark img { display: block; width: min(100%, 520px); height: auto; margin-left: -6px; }
 .wordmark span { color: var(--band-accent); }
 .expand { font-family: var(--serif); font-size: clamp(1.1rem, 0.95rem + 0.6vw, 1.4rem); color: var(--band-ink); max-width: none; }
 .expand b { color: var(--band-accent); font-weight: 700; }
@@ -251,8 +252,7 @@ footer .wrap { padding-block: 24px; display: flex; gap: 10px 28px; flex-wrap: wr
     <div class="hero-grid">
       <div class="hero-text">
         <div class="hero-kicker">Semi-analytical impact and slamming response · plate strips and stiffened panels</div>
-        <h1 class="wordmark">UltiMech<span>/</span></h1>
-        <p class="expand"><b>Ulti</b>mate and <b>I</b>mpact <b>Mech</b>anics</p>
+        <h1 class="wordmark"><img src="ultimech_logo_animated.svg" width="440" height="140" alt="UltiMech: Ultimate and Impact Mechanics"></h1>
         <p class="tagline">A program that couples elastic-plastic beam theory with analytical hydrodynamics.</p>
         <p class="hero-lede">UltiMech computes the elastoplastic response of plates and stiffened panels to water slamming and pressure pulses. Elastoplastic beam theory and the hydrodynamic pressures are formulated analytically, so a case reduces to a few equations of motion and runs in seconds.</p>
         <p class="hero-lede">Three modules share one structural solver. Module 1 applies a prescribed pressure pulse, from slamming pressures to explosion loads; Module 2 couples the structure to the water in flat water impact with the HELPS hydro-elastoplastic slamming model; Module 3, wedge water impact, is under development. Static load–deflection curves of the structure are generated and can be well applied for designing against low-velocity structural impact, ice loading, etc.</p>

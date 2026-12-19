@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 14 104 92" width="208" height="184"><title>UltiMech mark</title><defs><linearGradient id="gmk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00C2D1"/><stop offset=".55" stop-color="#2C5BE0"/><stop offset="1" stop-color="#7B2FF7"/></linearGradient><filter id="fmk" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22.0 30.0 H98.0" stroke="#00C2D1" stroke-width="2" opacity=".28"/>
+<path d="M22.00 30.00 C22.00 37.31 27.46 43.00 35.00 43.00 L85.00 43.00 C92.54 43.00 98.00 37.31 98.00 30.00" stroke="#00C2D1" stroke-width="2.2" opacity="0.35"/>
+<path d="M22.00 30.00 C22.00 44.06 30.19 55.00 41.50 55.00 L78.50 55.00 C89.81 55.00 98.00 44.06 98.00 30.00" stroke="#00A9D6" stroke-width="2.6" opacity="0.45"/>
+<path d="M22.00 30.00 C22.00 50.81 32.92 67.00 48.00 67.00 L72.00 67.00 C87.08 67.00 98.00 50.81 98.00 30.00" stroke="#1C86DE" stroke-width="3.0" opacity="0.6"/>
+<path d="M22.00 30.00 C22.00 58.12 35.65 80.00 54.50 80.00 L65.50 80.00 C84.35 80.00 98.00 58.12 98.00 30.00" stroke="#2C5BE0" stroke-width="3.6" opacity="0.75"/>
+<path d="M22.00 30.00 C22.00 66.00 37.96 94.00 60.00 94.00 L60.00 94.00 C82.04 94.00 98.00 66.00 98.00 30.00" stroke="url(#gmk)" stroke-width="11" opacity="0.45" filter="url(#fmk)"/>
+<path d="M22.00 30.00 C22.00 66.00 37.96 94.00 60.00 94.00 L60.00 94.00 C82.04 94.00 98.00 66.00 98.00 30.00" stroke="url(#gmk)" stroke-width="9"/>
+</g>
+<circle cx="35.00" cy="43.00" r="1.90" fill="#FFB627" opacity="0.45"/>
+<circle cx="85.00" cy="43.00" r="1.90" fill="#FFB627" opacity="0.45"/>
+<circle cx="41.50" cy="55.00" r="2.35" fill="#FFB627" opacity="0.60"/>
+<circle cx="78.50" cy="55.00" r="2.35" fill="#FFB627" opacity="0.60"/>
+<circle cx="48.00" cy="67.00" r="2.80" fill="#FFB627" opacity="0.75"/>
+<circle cx="72.00" cy="67.00" r="2.80" fill="#FFB627" opacity="0.75"/>
+<circle cx="54.50" cy="80.00" r="3.25" fill="#FFB627" opacity="0.90"/>
+<circle cx="65.50" cy="80.00" r="3.25" fill="#FFB627" opacity="0.90"/>
+<circle cx="60.0" cy="94.0" r="5.6" fill="#FFB627" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="22.0" cy="30.0" r="4.5" fill="#FFB627" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="98.0" cy="30.0" r="4.5" fill="#FFB627" stroke="#FFFFFF" stroke-width="1.8"/></svg>

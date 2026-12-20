@@ -417,7 +417,6 @@ footer .wrap { padding-block: 24px; display: flex; gap: 10px 28px; flex-wrap: wr
       <div style="display:grid; gap:14px">
         <div class="callout"><b>Where hardening acts</b><p class="note">A point hinge has no length, so each part that deforms plastically is given a strain measure: the stationary bending hinges over 0.75 times the section depth (the midspan kink counts as two hinges), the yielding span over its length, and the shear zone over 1.3 times its length. Moving bending hinges enter material that has not yielded and keep the virgin capacity.</p></div>
         <div class="callout"><b>Effect</b><p class="note">Hardening matters most where the panel stretches as a membrane or the web yields in shear. Against like-for-like ABAQUS beam models of a 1 m plate strip, UltiMech reproduces the effect of hardening within one percentage point below a quarter-span deflection.</p></div>
-        <div class="callout"><b>Not modelled</b><p class="note">Strain-rate effects, which raise the yield stress under fast loading, and fracture.</p></div>
       </div>
     </div>
   </div></section>
@@ -444,15 +443,6 @@ footer .wrap { padding-block: 24px; display: flex; gap: 10px 28px; flex-wrap: wr
   </div></section>
 
   <section class="sec"><div class="wrap">
-    <div class="head"><div class="kicker">Range of validity</div><h2>Known limitations</h2></div>
-    <ul class="plain">
-      <li>Deep, short stiffeners under prescribed pressure peak at 0.85–1.16 of ABAQUS shell models (24 pulses, seven sections). In water impact UltiMech gives 1.01–1.10 of them for deep panels.</li>
-      <li>Near the static collapse pressure under slow loading, results are estimates; UltiMech issues a warning.</li>
-      <li>Beyond about a quarter-span deflection, strain localises at the clamp in finite element models, which beam-hinge theory does not represent.</li>
-      <li>Plate dishing between stiffeners, tripping, web buckling and interaction between neighbouring stiffeners are not modelled.</li>
-    </ul>
-  </div></section>
-  <section class="sec"><div class="wrap">
     <div class="head"><div class="kicker">Scope</div><h2>Intended use and limitations</h2></div>
     <div class="cols">
       <div class="head"><h3>Intended use</h3>
@@ -462,11 +452,14 @@ footer .wrap { padding-block: 24px; display: flex; gap: 10px 28px; flex-wrap: wr
           <li>Screening of accidental-limit-state slamming before a finite element analysis.</li>
         </ul>
       </div>
-      <div class="head"><h3>Not modelled</h3>
+      <div class="head"><h3>Limitations</h3>
         <ul class="plain">
-          <li>Strain-rate effects and fracture.</li>
-          <li>Plate dishing between stiffeners, tripping, local or shear buckling of the web.</li>
-          <li>Interaction between neighbouring stiffeners, air cushioning, and impact angles above a few degrees (until Module 3).</li>
+          <li>Not modelled: strain-rate effects, which raise the yield stress under fast loading, and fracture.</li>
+          <li>Not modelled: plate dishing between stiffeners, tripping, local or shear buckling of the web, and interaction between neighbouring stiffeners.</li>
+          <li>Not modelled: air cushioning and impact angles above a few degrees (until Module 3).</li>
+          <li>Beyond about a quarter-span deflection, strain localises at the clamp in finite element models, which beam-hinge theory does not represent.</li>
+          <li>Near the static collapse pressure under slow loading, results are estimates; UltiMech issues a warning.</li>
+          <li>Deep, short stiffeners peak at 0.85–1.16 of ABAQUS shell models under prescribed pressure (24 pulses, seven sections) and at 1.01–1.10 in water impact.</li>
         </ul>
       </div>
     </div>
